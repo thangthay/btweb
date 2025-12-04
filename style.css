@@ -1,0 +1,64 @@
+/* --- BƯỚC 3: Thẻ BODY --- */
+/* Yêu cầu: Sửa họ phông chữ (font-family) và kích thước (font-size) */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    margin: 0; /* (Khuyến nghị thêm) Xóa lề trắng mặc định của trình duyệt */
+}
+
+/* --- BƯỚC 4: Thẻ HEADER --- */
+/* Yêu cầu: Sửa màu nền (background-color) */
+header {
+    background-color: #283e51; /* Màu xanh đậm */
+    color: white; /* (Tùy chọn) Chữ trắng cho dễ đọc */
+    padding: 20px;
+}
+
+/* --- BƯỚC 5: Thẻ NAV --- */
+/* Yêu cầu: Sửa màu nền (background-color) */
+nav {
+    background-color: #eeeeee; /* Màu xám nhạt */
+    padding: 10px;
+}
+
+/* --- BƯỚC 6: Thẻ MAIN --- */
+/* Yêu cầu: Sửa màu nền và kích thước phông chữ */
+main {
+    background-color: #ffffff; /* Màu trắng */
+    font-size: 1.1em; /* Chữ to hơn mức bình thường một chút */
+    padding: 20px;
+}
+
+/* --- BƯỚC 7: Thẻ FOOTER --- */
+/* Yêu cầu: Sửa màu nền (background-color) */
+footer {
+    background-color: #000000; /* Màu đen */
+    color: white; /* (Tùy chọn) Chữ trắng */
+    padding: 10px;
+    text-align: center;
+}
+
+/* --- BƯỚC 8: Thẻ LI (Mục danh sách) --- */
+/* Yêu cầu: Sửa thuộc tính hiển thị (display) và chiều rộng (width) */
+/* Mục đích: Biến danh sách dọc thành menu ngang */
+nav ul li {
+    display: inline-block; /* Hiển thị ngang hàng nhau */
+    width: 150px;          /* Chiều rộng mỗi mục */
+    text-align: center;    /* (Tùy chọn) Căn giữa chữ trong ô */
+    background-color: #ddd; /* (Tùy chọn) Màu nền để dễ nhìn thấy khối */
+    margin: 5px;           /* (Tùy chọn) Khoảng cách giữa các nút */
+}
+
+/* --- BƯỚC 9: Thẻ H1 --- */
+/* Yêu cầu: Sửa căn chỉnh (text-align), font, và màu sắc (color) */
+h1 {
+    text-align: center;    /* Căn giữa trang */
+    font-family: "Georgia", serif; /* Font chữ có chân cho tiêu đề */
+    color: #f1c40f;        /* Màu vàng nổi bật */
+}
+
+/* --- BƯỚC 10: Thẻ P (Đoạn văn) --- */
+/* Yêu cầu: Sửa chiều cao dòng (line-height) */
+p {
+    line-height: 1.6; /* Tăng khoảng cách dòng cho dễ đọc */
+}
